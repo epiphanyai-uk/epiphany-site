@@ -11,9 +11,7 @@ const Layout = () => {
   ] = useState(false)
 
   return (
-   <div 
-  //  className={styles.appShell}
-   >
+    <div>
       <Header
         isLeftSideBarOpen={
           isLeftSideBarOpen

@@ -14,6 +14,7 @@
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.38.0",
     "@vanilla-extract/css": "^1.20.1",
+    "@vercel/analytics": "^2.0.1",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express-rate-limit": "^8.5.2",
